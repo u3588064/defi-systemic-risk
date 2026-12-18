@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T07:54:13.884604+00:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T07:30:07.698533+00:00",
   "methodology_version": "1.0",
   "stablecoin_stress": {
-    "total_stablecoin_mcap_usd_bn": 252.17,
-    "system_peg_stress_index": 0.074005,
-    "system_stress_level": "NORMAL",
+    "total_stablecoin_mcap_usd_bn": 252.23,
+    "system_peg_stress_index": 0.102253,
+    "system_stress_level": "MILD",
     "critical_count": 0,
     "warning_count": 1,
     "coins": [
@@ -13,109 +13,109 @@
         "id": "frax",
         "symbol": "FRAX",
         "name": "Legacy Frax Dollar",
-        "price_usd": 0.993047,
-        "peg_deviation": -0.006953,
-        "peg_deviation_pct": 0.6953,
+        "price_usd": 0.992289,
+        "peg_deviation": -0.007711,
+        "peg_deviation_pct": 0.7711,
         "status": "WARNING",
-        "market_cap_usd_bn": 0.218,
+        "market_cap_usd_bn": 0.217,
         "volume_24h_usd_bn": 0.001,
-        "price_change_24h_pct": 0.0783
-      },
-      {
-        "id": "first-digital-usd",
-        "symbol": "FDUSD",
-        "name": "First Digital USD",
-        "price_usd": 0.99508,
-        "peg_deviation": -0.00492,
-        "peg_deviation_pct": 0.492,
-        "status": "STABLE",
-        "market_cap_usd_bn": 0.253,
-        "volume_24h_usd_bn": 0.077,
-        "price_change_24h_pct": -0.0832
+        "price_change_24h_pct": -0.0474
       },
       {
         "id": "paxos-standard",
         "symbol": "USDP",
         "name": "Pax Dollar",
-        "price_usd": 0.996661,
-        "peg_deviation": -0.003339,
-        "peg_deviation_pct": 0.3339,
+        "price_usd": 0.995705,
+        "peg_deviation": -0.004295,
+        "peg_deviation_pct": 0.4295,
         "status": "STABLE",
         "market_cap_usd_bn": 0.02,
         "volume_24h_usd_bn": 0.001,
-        "price_change_24h_pct": 0.0699
+        "price_change_24h_pct": -0.082
       },
       {
         "id": "usdd",
         "symbol": "USDD",
         "name": "USDD",
-        "price_usd": 0.997307,
-        "peg_deviation": -0.002693,
-        "peg_deviation_pct": 0.2693,
+        "price_usd": 0.995872,
+        "peg_deviation": -0.004128,
+        "peg_deviation_pct": 0.4128,
         "status": "STABLE",
-        "market_cap_usd_bn": 1.454,
+        "market_cap_usd_bn": 1.465,
         "volume_24h_usd_bn": 0.003,
-        "price_change_24h_pct": -0.0959
+        "price_change_24h_pct": -0.0762
+      },
+      {
+        "id": "first-digital-usd",
+        "symbol": "FDUSD",
+        "name": "First Digital USD",
+        "price_usd": 0.997545,
+        "peg_deviation": -0.002455,
+        "peg_deviation_pct": 0.2455,
+        "status": "STABLE",
+        "market_cap_usd_bn": 0.254,
+        "volume_24h_usd_bn": 0.102,
+        "price_change_24h_pct": 0.2501
       },
       {
         "id": "true-usd",
         "symbol": "TUSD",
         "name": "TrueUSD",
-        "price_usd": 0.998637,
-        "peg_deviation": -0.001363,
-        "peg_deviation_pct": 0.1363,
+        "price_usd": 0.998412,
+        "peg_deviation": -0.001588,
+        "peg_deviation_pct": 0.1588,
         "status": "STABLE",
         "market_cap_usd_bn": 0.494,
-        "volume_24h_usd_bn": 0.016,
-        "price_change_24h_pct": 0.035
+        "volume_24h_usd_bn": 0.015,
+        "price_change_24h_pct": -0.0203
       },
       {
         "id": "tether",
         "symbol": "USDT",
         "name": "Tether",
-        "price_usd": 0.999139,
-        "peg_deviation": -0.000861,
-        "peg_deviation_pct": 0.0861,
+        "price_usd": 0.998818,
+        "peg_deviation": -0.001182,
+        "peg_deviation_pct": 0.1182,
         "status": "STABLE",
-        "market_cap_usd_bn": 171.577,
-        "volume_24h_usd_bn": 47.795,
-        "price_change_24h_pct": 0.018
+        "market_cap_usd_bn": 171.522,
+        "volume_24h_usd_bn": 49.195,
+        "price_change_24h_pct": -0.0303
       },
       {
         "id": "ethena-usde",
         "symbol": "USDE",
         "name": "Ethena USDe",
-        "price_usd": 0.99955,
-        "peg_deviation": -0.00045,
-        "peg_deviation_pct": 0.045,
+        "price_usd": 0.999208,
+        "peg_deviation": -0.000792,
+        "peg_deviation_pct": 0.0792,
         "status": "STABLE",
-        "market_cap_usd_bn": 4.751,
-        "volume_24h_usd_bn": 0.019,
-        "price_change_24h_pct": 0.0281
+        "market_cap_usd_bn": 4.75,
+        "volume_24h_usd_bn": 0.027,
+        "price_change_24h_pct": -0.025
       },
       {
         "id": "usd-coin",
         "symbol": "USDC",
         "name": "USDC",
-        "price_usd": 0.999576,
-        "peg_deviation": -0.000424,
-        "peg_deviation_pct": 0.0424,
+        "price_usd": 0.999399,
+        "peg_deviation": -0.000601,
+        "peg_deviation_pct": 0.0601,
         "status": "STABLE",
-        "market_cap_usd_bn": 69.192,
-        "volume_24h_usd_bn": 14.343,
-        "price_change_24h_pct": 0.0038
+        "market_cap_usd_bn": 69.319,
+        "volume_24h_usd_bn": 15.535,
+        "price_change_24h_pct": -0.0174
       },
       {
         "id": "dai",
         "symbol": "DAI",
         "name": "Dai",
-        "price_usd": 1.0,
-        "peg_deviation": 0.0,
-        "peg_deviation_pct": 0.0,
+        "price_usd": 0.999873,
+        "peg_deviation": -0.000127,
+        "peg_deviation_pct": 0.0127,
         "status": "STABLE",
-        "market_cap_usd_bn": 4.211,
-        "volume_24h_usd_bn": 0.202,
-        "price_change_24h_pct": 0.0053
+        "market_cap_usd_bn": 4.19,
+        "volume_24h_usd_bn": 0.238,
+        "price_change_24h_pct": 0.0024
       }
     ]
   },
@@ -123,11 +123,11 @@
     "system_leverage_index": 0.0,
     "system_leverage_pct": 0.0,
     "system_stress_level": "LOW",
-    "total_lending_tvl_usd_bn": 25.19,
+    "total_lending_tvl_usd_bn": 25.45,
     "protocols": [
       {
         "protocol": "aave-v3",
-        "tvl_usd_bn": 12.68,
+        "tvl_usd_bn": 12.88,
         "total_borrow_usd_bn": 0.0,
         "utilization": 0.0,
         "utilization_pct": 0.0,
@@ -137,27 +137,27 @@
       },
       {
         "protocol": "morpho-blue",
-        "tvl_usd_bn": 11.606,
+        "tvl_usd_bn": 11.655,
         "total_borrow_usd_bn": 0.0,
         "utilization": 0.0,
         "utilization_pct": 0.0,
         "stress_level": "LOW",
         "avg_borrow_apy_pct": 0.0,
-        "pool_count": 681
+        "pool_count": 682
       },
       {
         "protocol": "compound-v3",
-        "tvl_usd_bn": 0.85,
+        "tvl_usd_bn": 0.854,
         "total_borrow_usd_bn": 0.0,
         "utilization": 0.0,
         "utilization_pct": 0.0,
         "stress_level": "LOW",
         "avg_borrow_apy_pct": 0.0,
-        "pool_count": 98
+        "pool_count": 97
       },
       {
         "protocol": "compound-v2",
-        "tvl_usd_bn": 0.056,
+        "tvl_usd_bn": 0.057,
         "total_borrow_usd_bn": 0.0,
         "utilization": 0.0,
         "utilization_pct": 0.0,
@@ -170,23 +170,23 @@
   "bridge_risk": {},
   "liquidation_cascade": {
     "method": "TVL-proxy (no Graph data)",
-    "lending_tvl_usd_bn": 36.76,
+    "lending_tvl_usd_bn": 36.99,
     "avg_ltv_assumption": 0.7,
     "scenarios": {
       "drop_10pct": {
-        "estimated_liquidatable_usd_bn": 5.25
+        "estimated_liquidatable_usd_bn": 5.28
       },
       "drop_20pct": {
-        "estimated_liquidatable_usd_bn": 10.5
+        "estimated_liquidatable_usd_bn": 10.57
       },
       "drop_30pct": {
-        "estimated_liquidatable_usd_bn": 15.75
+        "estimated_liquidatable_usd_bn": 15.85
       },
       "drop_40pct": {
-        "estimated_liquidatable_usd_bn": 21.0
+        "estimated_liquidatable_usd_bn": 21.14
       },
       "drop_50pct": {
-        "estimated_liquidatable_usd_bn": 26.25
+        "estimated_liquidatable_usd_bn": 26.42
       }
     }
   },
@@ -207,26 +207,26 @@
     }
   },
   "defi_global": {
-    "defi_market_cap": "77073616798.65446",
-    "eth_market_cap": "172121392826.4452",
-    "defi_to_eth_ratio": "44.77688944483599",
-    "trading_volume_24h": "3243343009.8772783",
-    "defi_dominance": "4.40658679099402",
+    "defi_market_cap": "77315967138.5826",
+    "eth_market_cap": "174763177332.12537",
+    "defi_to_eth_ratio": "44.2462617219927",
+    "trading_volume_24h": "3034463418.604935",
+    "defi_dominance": "4.420905223778452",
     "top_coin_name": "Hyperliquid",
-    "top_coin_defi_dominance": 20.191361541041868
+    "top_coin_defi_dominance": 19.4320411313884
   },
   "top_chains_tvl": [
     {
       "chain": "Ethereum",
-      "tvl_usd_bn": 31.17
+      "tvl_usd_bn": 31.55
     },
     {
       "chain": "Solana",
-      "tvl_usd_bn": 3.93
+      "tvl_usd_bn": 3.92
     },
     {
       "chain": "Tron",
-      "tvl_usd_bn": 3.87
+      "tvl_usd_bn": 3.9
     },
     {
       "chain": "Base",
@@ -234,19 +234,19 @@
     },
     {
       "chain": "BSC",
-      "tvl_usd_bn": 3.56
+      "tvl_usd_bn": 3.55
     },
     {
       "chain": "Hyperliquid L1",
-      "tvl_usd_bn": 2.27
+      "tvl_usd_bn": 2.22
     },
     {
       "chain": "Arbitrum",
-      "tvl_usd_bn": 1.04
+      "tvl_usd_bn": 1.05
     },
     {
       "chain": "Robinhood Chain",
-      "tvl_usd_bn": 0.95
+      "tvl_usd_bn": 0.96
     },
     {
       "chain": "Ink",
@@ -254,7 +254,7 @@
     },
     {
       "chain": "Monad",
-      "tvl_usd_bn": 0.63
+      "tvl_usd_bn": 0.62
     }
   ]
 }
